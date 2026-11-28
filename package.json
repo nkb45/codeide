@@ -1,0 +1,12 @@
+{
+  "name": "vscode-cpp-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A VS Code-inspired browser IDE for compiling and running C++ locally.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
